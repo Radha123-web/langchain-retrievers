@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+
+chromadb
+faiss-cpu
+
+wikipedia
+
+python-dotenv
+pypdf
+
+tiktoken
